@@ -1,0 +1,219 @@
+* {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background-color: #596976;
+}
+
+#calc-body {
+  height: 600px;
+  width: 400px;
+  background-color: #f3f3f6;
+  box-shadow: 5px 5px 32px #444b52, -5px -5px 32px #688094;
+  border-radius: 35px;
+}
+
+#text-box {
+  color: black;
+  height: 60px;
+  width: 380px;
+  position: relative;
+  top: 30px;
+  left: 1px;
+  font-size: 60px;
+  border-radius: 20px 20px 0 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 500;
+  text-align: right;
+  outline: none;
+  border: none;
+  background-color: #f3f3f6;
+}
+
+.btn {
+  height: 75px;
+  width: 75px;
+  margin: 9px;
+  position: relative;
+  top: 60px;
+  left: 7px;
+  font-size: 35px;
+  font-family: "Gill Sans", "Gill Sans MT", "Trebuchet MS", sans-serif;
+  background-color: #f3f3f6;
+  border-radius: 20px;
+  outline: none;
+  border: none;
+  font-family: "Inter", sans-serif;
+  box-shadow: 5px 5px 15px #e1e1e5, -5px -5px 5px #f7f7fa, inset 3px 3px 1px #f7f7fa;
+  font-weight: 500;
+}
+
+.btn:hover {
+    color: #333;
+    cursor: pointer;
+}
+
+
+.btn:active {
+    box-shadow: inset 2px 2px 2px #e5e5e8, inset -2px -2px 1px #f7f7fa;
+    transform: translate(1px, 1px)
+}
+
+#b17 {
+  width: 172px;
+  padding: 0 95px 0 0;
+}
+
+#b1, #b2, #b3 {
+    color: #64666a;
+}
+
+#b4, #b8, #b12, #b16, #b19 {
+    color: #ff8900;
+}
+
+/* From Uiverse.io by Madflows */ 
+.toggle-switch {
+  position: fixed;
+  width: 100px;
+  height: 50px;
+  --light: #d8dbe0;
+  --dark: #28292c;
+  --link: rgb(27, 129, 112);
+  --link-hover: rgb(24, 94, 82);
+  top: 10px
+}
+
+.switch-label {
+  position: absolute;
+  width: 100%;
+  height: 50px;
+  background-color: var(--dark);
+  border-radius: 25px;
+  cursor: pointer;
+  border: 3px solid var(--dark);
+}
+
+.checkbox {
+  position: absolute;
+  display: none;
+}
+
+.slider {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 25px;
+  -webkit-transition: 0.3s;
+  transition: 0.3s;
+}
+
+.checkbox:checked ~ .slider {
+  background-color: var(--light);
+}
+
+.slider::before {
+  content: "";
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  -webkit-box-shadow: inset 12px -4px 0px 0px var(--light);
+  box-shadow: inset 12px -4px 0px 0px var(--light);
+  background-color: var(--dark);
+  -webkit-transition: 0.3s;
+  transition: 0.3s;
+}
+
+.checkbox:checked ~ .slider::before {
+  -webkit-transform: translateX(50px);
+  -ms-transform: translateX(50px);
+  transform: translateX(50px);
+  background-color: var(--dark);
+  -webkit-box-shadow: none;
+  box-shadow: none;
+}
+
+/* dark mode */
+#calc-body-dark {
+  background-color: #273545;
+  box-shadow: 5px 5px 32px #444b52, -5px -5px 32px #688094;
+  height: 600px;
+  width: 400px;
+  border-radius: 35px;
+}
+
+#text-box-dark {
+  color: white;
+  background-color: #273545;
+  height: 60px;
+  width: 380px;
+  position: relative;
+  top: 30px;
+  left: 1px;
+  font-size: 60px;
+  border-radius: 20px 20px 0 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 500;
+  text-align: right;
+  outline: none;
+  border: none;
+}
+
+.btn-dark {
+  color: white;
+  background-color: #273545;
+  box-shadow: 5px 5px 15px #1e2935, -3px -3px 10px #39495c, inset 3px 3px 1px #36495f;
+}
+
+.btn-dark:hover {
+    color: #ddd;
+    cursor: pointer;
+}
+
+.btn-dark:active {
+    box-shadow: inset 2px 2px 2px #1e2935, inset -2px -2px 1px #39495c;
+    transform: translate(1px, 1px)
+}
+
+
+/* mobile responsive */
+@media (max-width:500px){
+  #calc-body, #calc-body-dark {
+    height: 450px;
+    width: 300px;
+    border-radius: 25px;
+  }
+
+  .btn {
+    height: 57px;
+    width: 57px;
+    border-radius: 15px;
+    font-size: 20px;
+    margin: 5px;
+    position: relative;
+    top: 40px;
+  }
+  
+  #b17 {
+    width: 130px;
+    padding: 0 70px 0 0;
+  }
+  
+  #text-box, #text-box-dark {
+    height: 50px;
+    width: 280px;
+    font-size: 45px;
+    position: relative;
+    top: 15px;
+  }
+
+}

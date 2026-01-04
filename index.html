@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="calicon.jpg"/>
+  </head>
+  <body>
+    <div id="calc-body">
+      <input type="text" id="text-box" placeholder="0"/>
+      <br />
+      <button onclick="clearDisplay()" class="btn" id="b1">AC</button>
+      <button onclick="toggleSign()" class="btn" id="b2">±</button>
+      <button onclick="press('%')" class="btn" id="b3">%</button>
+      <button onclick="press('÷','/')" class="btn" id="b4">÷</button>
+      <br />
+      <button onclick="press('7')" class="btn" id="b5">7</button>
+      <button onclick="press('8')" class="btn" id="b6">8</button>
+      <button onclick="press('9')" class="btn" id="b7">9</button>
+      <button onclick="press('x','*')" class="btn" id="b8">×</button>
+      <br />
+      <button onclick="press('4')" class="btn" id="b9">4</button>
+      <button onclick="press('5')" class="btn" id="b10">5</button>
+      <button onclick="press('6')" class="btn" id="b11">6</button>
+      <button onclick="press('-')" class="btn" id="b12">–</button>
+      <br />
+      <button onclick="press('1')" class="btn" id="b13">1</button>
+      <button onclick="press('2')" class="btn" id="b14">2</button>
+      <button onclick="press('3')" class="btn" id="b15">3</button>
+      <button onclick="press('+')" class="btn" id="b16">+</button>
+      <br />
+      <button onclick="press('0')" class="btn" id="b17">0</button>
+      <button onclick="press('.')" class="btn" id="b18">•</button>
+      <button onclick="calculate()" class="btn" id="b19">=</button>
+    </div>
+    <div class="toggle-switch">
+      <label class="switch-label">
+        <input type="checkbox" class="checkbox" onchange="toggleMode()"/>
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
